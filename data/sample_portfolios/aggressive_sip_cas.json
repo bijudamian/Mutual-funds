@@ -1,0 +1,9 @@
+{
+  "as_of_date": "2026-12-02",
+  "positions": [
+    {"scheme_name":"HDFC Mid-Cap Opportunities Fund","current_value":260000,"monthly_sip":12000,"lots":[{"purchase_date":"2026-08-02","purchase_cost":240000,"current_value":150000},{"purchase_date":"2025-07-10","purchase_cost":100000,"current_value":110000}]},
+    {"scheme_name":"Nippon India Small Cap Fund","current_value":230000,"monthly_sip":15000,"lots":[{"purchase_date":"2026-10-01","purchase_cost":210000,"current_value":130000},{"purchase_date":"2025-04-17","purchase_cost":90000,"current_value":100000}]},
+    {"scheme_name":"Quant Mid Cap Fund","current_value":210000,"monthly_sip":10000,"lots":[{"purchase_date":"2026-11-03","purchase_cost":205000,"current_value":120000},{"purchase_date":"2025-08-14","purchase_cost":75000,"current_value":90000}]},
+    {"scheme_name":"SBI Small Cap Fund","current_value":180000,"monthly_sip":9000,"lots":[{"purchase_date":"2026-06-15","purchase_cost":160000,"current_value":100000},{"purchase_date":"2025-05-19","purchase_cost":70000,"current_value":80000}]}
+  ]
+}

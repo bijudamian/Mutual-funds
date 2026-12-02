@@ -1,0 +1,3027 @@
+[
+    {
+        "scheme_name":  "HDFC Flexi Cap Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Flexi Cap",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.087388282025819275,
+                             "ticker":  "HDFCBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.084806355511420073,
+                             "ticker":  "ICICIBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.082224428997020857,
+                             "ticker":  "SBIN",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.079642502482621655,
+                             "ticker":  "AXISBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.071499503475670315,
+                             "ticker":  "KOTAKBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.068917576961271113,
+                             "ticker":  "BAJFINANCE",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0663356504468719,
+                             "ticker":  "INFY",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0637537239324727,
+                             "ticker":  "TCS",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.055610724925521354,
+                             "ticker":  "HCLTECH",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.053028798411122152,
+                             "ticker":  "WIPRO",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.050446871896722943,
+                             "ticker":  "RELIANCE",
+                             "sector":  "Energy",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.047864945382323741,
+                             "ticker":  "LT",
+                             "sector":  "Industrials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0397219463753724,
+                             "ticker":  "BHARTIARTL",
+                             "sector":  "Telecommunications",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.037140019860973192,
+                             "ticker":  "ITC",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.034558093346573983,
+                             "ticker":  "HINDUNILVR",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.031976166832174781,
+                             "ticker":  "MARUTI",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.023833167825223437,
+                             "ticker":  "SUNPHARMA",
+                             "sector":  "Healthcare",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.021251241310824232,
+                             "ticker":  "TATAMOTORS",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  96,
+        "expense_ratio":  0.55,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "Parag Parikh Flexi Cap Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Flexi Cap",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.088532382650029509,
+                             "ticker":  "AXISBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.085957615369380083,
+                             "ticker":  "KOTAKBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.083382848088730463,
+                             "ticker":  "BAJFINANCE",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.075262428203604681,
+                             "ticker":  "INFY",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.072687660922955061,
+                             "ticker":  "TCS",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.070112893642305413,
+                             "ticker":  "HCLTECH",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.067538126361655793,
+                             "ticker":  "WIPRO",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.059417706476530018,
+                             "ticker":  "RELIANCE",
+                             "sector":  "Energy",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.056842939195880376,
+                             "ticker":  "LT",
+                             "sector":  "Industrials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.054268171915230742,
+                             "ticker":  "BHARTIARTL",
+                             "sector":  "Telecommunications",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.051693404634581115,
+                             "ticker":  "ITC",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.043572984749455347,
+                             "ticker":  "HINDUNILVR",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.040998217468805706,
+                             "ticker":  "MARUTI",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.038423450188156072,
+                             "ticker":  "SUNPHARMA",
+                             "sector":  "Healthcare",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.035848682907506445,
+                             "ticker":  "TATAMOTORS",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.027728263022380673,
+                             "ticker":  "NTPC",
+                             "sector":  "Utilities",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.025153495741731039,
+                             "ticker":  "ASIANPAINT",
+                             "sector":  "Materials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.022578728461081405,
+                             "ticker":  "HDFCBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  95,
+        "expense_ratio":  0.64,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "SBI Flexicap Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Flexi Cap",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.089670156033971743,
+                             "ticker":  "INFY",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.087102508394232683,
+                             "ticker":  "TCS",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.079004542761208774,
+                             "ticker":  "HCLTECH",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.076436895121469492,
+                             "ticker":  "WIPRO",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0738692474817302,
+                             "ticker":  "RELIANCE",
+                             "sector":  "Energy",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.071301599841990929,
+                             "ticker":  "LT",
+                             "sector":  "Industrials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.063203634208967019,
+                             "ticker":  "BHARTIARTL",
+                             "sector":  "Telecommunications",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.060635986569227737,
+                             "ticker":  "ITC",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.058068338929488449,
+                             "ticker":  "HINDUNILVR",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.055500691289749167,
+                             "ticker":  "MARUTI",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.047402725656725264,
+                             "ticker":  "SUNPHARMA",
+                             "sector":  "Healthcare",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.044835078016985982,
+                             "ticker":  "TATAMOTORS",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.042267430377246694,
+                             "ticker":  "NTPC",
+                             "sector":  "Utilities",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.039699782737507412,
+                             "ticker":  "ASIANPAINT",
+                             "sector":  "Materials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.031601817104483509,
+                             "ticker":  "HDFCBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.029034169464744224,
+                             "ticker":  "ICICIBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.026466521825004939,
+                             "ticker":  "SBIN",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.023898874185265654,
+                             "ticker":  "AXISBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  96,
+        "expense_ratio":  0.73,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "Quant Active Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Multi Cap",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.091305208952267777,
+                             "ticker":  "WIPRO",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.083184789067142009,
+                             "ticker":  "RELIANCE",
+                             "sector":  "Energy",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.080610021786492389,
+                             "ticker":  "LT",
+                             "sector":  "Industrials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.078035254505842741,
+                             "ticker":  "BHARTIARTL",
+                             "sector":  "Telecommunications",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0754604872251931,
+                             "ticker":  "ITC",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.067340067340067339,
+                             "ticker":  "HINDUNILVR",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.064765300059417719,
+                             "ticker":  "MARUTI",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.062190532778768071,
+                             "ticker":  "SUNPHARMA",
+                             "sector":  "Healthcare",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.059615765498118443,
+                             "ticker":  "TATAMOTORS",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.051495345612992675,
+                             "ticker":  "NTPC",
+                             "sector":  "Utilities",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.048920578332343041,
+                             "ticker":  "ASIANPAINT",
+                             "sector":  "Materials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.046345811051693407,
+                             "ticker":  "HDFCBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.043771043771043773,
+                             "ticker":  "ICICIBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.035650623885918005,
+                             "ticker":  "SBIN",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.033075856605268371,
+                             "ticker":  "AXISBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.030501089324618737,
+                             "ticker":  "KOTAKBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.027926322043969103,
+                             "ticker":  "BAJFINANCE",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.019805902158843335,
+                             "ticker":  "INFY",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  97,
+        "expense_ratio":  0.82,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "Mirae Asset Large Cap Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Large Cap",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.087388282025819275,
+                             "ticker":  "BHARTIARTL",
+                             "sector":  "Telecommunications",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.084806355511420073,
+                             "ticker":  "ITC",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.082224428997020857,
+                             "ticker":  "HINDUNILVR",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.079642502482621655,
+                             "ticker":  "MARUTI",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.071499503475670315,
+                             "ticker":  "SUNPHARMA",
+                             "sector":  "Healthcare",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.068917576961271113,
+                             "ticker":  "TATAMOTORS",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0663356504468719,
+                             "ticker":  "NTPC",
+                             "sector":  "Utilities",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0637537239324727,
+                             "ticker":  "ASIANPAINT",
+                             "sector":  "Materials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.055610724925521354,
+                             "ticker":  "HDFCBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.053028798411122152,
+                             "ticker":  "ICICIBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.050446871896722943,
+                             "ticker":  "SBIN",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.047864945382323741,
+                             "ticker":  "AXISBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0397219463753724,
+                             "ticker":  "KOTAKBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.037140019860973192,
+                             "ticker":  "BAJFINANCE",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.034558093346573983,
+                             "ticker":  "INFY",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.031976166832174781,
+                             "ticker":  "TCS",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.023833167825223437,
+                             "ticker":  "HCLTECH",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.021251241310824232,
+                             "ticker":  "WIPRO",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  98,
+        "expense_ratio":  0.91,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "Nippon India Large Cap Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Large Cap",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.088532382650029509,
+                             "ticker":  "MARUTI",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.085957615369380083,
+                             "ticker":  "SUNPHARMA",
+                             "sector":  "Healthcare",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.083382848088730463,
+                             "ticker":  "TATAMOTORS",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.075262428203604681,
+                             "ticker":  "NTPC",
+                             "sector":  "Utilities",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.072687660922955061,
+                             "ticker":  "ASIANPAINT",
+                             "sector":  "Materials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.070112893642305413,
+                             "ticker":  "HDFCBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.067538126361655793,
+                             "ticker":  "ICICIBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.059417706476530018,
+                             "ticker":  "SBIN",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.056842939195880376,
+                             "ticker":  "AXISBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.054268171915230742,
+                             "ticker":  "KOTAKBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.051693404634581115,
+                             "ticker":  "BAJFINANCE",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.043572984749455347,
+                             "ticker":  "INFY",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.040998217468805706,
+                             "ticker":  "TCS",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.038423450188156072,
+                             "ticker":  "HCLTECH",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.035848682907506445,
+                             "ticker":  "WIPRO",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.027728263022380673,
+                             "ticker":  "RELIANCE",
+                             "sector":  "Energy",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.025153495741731039,
+                             "ticker":  "LT",
+                             "sector":  "Industrials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.022578728461081405,
+                             "ticker":  "BHARTIARTL",
+                             "sector":  "Telecommunications",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  98,
+        "expense_ratio":  1,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "ICICI Prudential Bluechip Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Large Cap",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.089670156033971743,
+                             "ticker":  "NTPC",
+                             "sector":  "Utilities",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.087102508394232683,
+                             "ticker":  "ASIANPAINT",
+                             "sector":  "Materials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.079004542761208774,
+                             "ticker":  "HDFCBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.076436895121469492,
+                             "ticker":  "ICICIBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0738692474817302,
+                             "ticker":  "SBIN",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.071301599841990929,
+                             "ticker":  "AXISBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.063203634208967019,
+                             "ticker":  "KOTAKBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.060635986569227737,
+                             "ticker":  "BAJFINANCE",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.058068338929488449,
+                             "ticker":  "INFY",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.055500691289749167,
+                             "ticker":  "TCS",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.047402725656725264,
+                             "ticker":  "HCLTECH",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.044835078016985982,
+                             "ticker":  "WIPRO",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.042267430377246694,
+                             "ticker":  "RELIANCE",
+                             "sector":  "Energy",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.039699782737507412,
+                             "ticker":  "LT",
+                             "sector":  "Industrials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.031601817104483509,
+                             "ticker":  "BHARTIARTL",
+                             "sector":  "Telecommunications",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.029034169464744224,
+                             "ticker":  "ITC",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.026466521825004939,
+                             "ticker":  "HINDUNILVR",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.023898874185265654,
+                             "ticker":  "MARUTI",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  97,
+        "expense_ratio":  1.09,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "Axis Bluechip Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Large Cap",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.091305208952267777,
+                             "ticker":  "ICICIBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.083184789067142009,
+                             "ticker":  "SBIN",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.080610021786492389,
+                             "ticker":  "AXISBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.078035254505842741,
+                             "ticker":  "KOTAKBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0754604872251931,
+                             "ticker":  "BAJFINANCE",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.067340067340067339,
+                             "ticker":  "INFY",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.064765300059417719,
+                             "ticker":  "TCS",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.062190532778768071,
+                             "ticker":  "HCLTECH",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.059615765498118443,
+                             "ticker":  "WIPRO",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.051495345612992675,
+                             "ticker":  "RELIANCE",
+                             "sector":  "Energy",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.048920578332343041,
+                             "ticker":  "LT",
+                             "sector":  "Industrials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.046345811051693407,
+                             "ticker":  "BHARTIARTL",
+                             "sector":  "Telecommunications",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.043771043771043773,
+                             "ticker":  "ITC",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.035650623885918005,
+                             "ticker":  "HINDUNILVR",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.033075856605268371,
+                             "ticker":  "MARUTI",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.030501089324618737,
+                             "ticker":  "SUNPHARMA",
+                             "sector":  "Healthcare",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.027926322043969103,
+                             "ticker":  "TATAMOTORS",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.019805902158843335,
+                             "ticker":  "NTPC",
+                             "sector":  "Utilities",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  97,
+        "expense_ratio":  1.18,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "UTI Nifty 50 Index Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Large Cap Index",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.087388282025819275,
+                             "ticker":  "KOTAKBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.084806355511420073,
+                             "ticker":  "BAJFINANCE",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.082224428997020857,
+                             "ticker":  "INFY",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.079642502482621655,
+                             "ticker":  "TCS",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.071499503475670315,
+                             "ticker":  "HCLTECH",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.068917576961271113,
+                             "ticker":  "WIPRO",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0663356504468719,
+                             "ticker":  "RELIANCE",
+                             "sector":  "Energy",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0637537239324727,
+                             "ticker":  "LT",
+                             "sector":  "Industrials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.055610724925521354,
+                             "ticker":  "BHARTIARTL",
+                             "sector":  "Telecommunications",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.053028798411122152,
+                             "ticker":  "ITC",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.050446871896722943,
+                             "ticker":  "HINDUNILVR",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.047864945382323741,
+                             "ticker":  "MARUTI",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0397219463753724,
+                             "ticker":  "SUNPHARMA",
+                             "sector":  "Healthcare",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.037140019860973192,
+                             "ticker":  "TATAMOTORS",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.034558093346573983,
+                             "ticker":  "NTPC",
+                             "sector":  "Utilities",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.031976166832174781,
+                             "ticker":  "ASIANPAINT",
+                             "sector":  "Materials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.023833167825223437,
+                             "ticker":  "HDFCBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.021251241310824232,
+                             "ticker":  "ICICIBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  99,
+        "expense_ratio":  0.55,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "HDFC Mid-Cap Opportunities Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Mid Cap",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.088532382650029509,
+                             "ticker":  "TCS",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.085957615369380083,
+                             "ticker":  "HCLTECH",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.083382848088730463,
+                             "ticker":  "WIPRO",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.075262428203604681,
+                             "ticker":  "RELIANCE",
+                             "sector":  "Energy",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.072687660922955061,
+                             "ticker":  "LT",
+                             "sector":  "Industrials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.070112893642305413,
+                             "ticker":  "BHARTIARTL",
+                             "sector":  "Telecommunications",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.067538126361655793,
+                             "ticker":  "ITC",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.059417706476530018,
+                             "ticker":  "HINDUNILVR",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.056842939195880376,
+                             "ticker":  "MARUTI",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.054268171915230742,
+                             "ticker":  "SUNPHARMA",
+                             "sector":  "Healthcare",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.051693404634581115,
+                             "ticker":  "TATAMOTORS",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.043572984749455347,
+                             "ticker":  "NTPC",
+                             "sector":  "Utilities",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.040998217468805706,
+                             "ticker":  "ASIANPAINT",
+                             "sector":  "Materials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.038423450188156072,
+                             "ticker":  "HDFCBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.035848682907506445,
+                             "ticker":  "ICICIBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.027728263022380673,
+                             "ticker":  "SBIN",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.025153495741731039,
+                             "ticker":  "AXISBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.022578728461081405,
+                             "ticker":  "KOTAKBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  96,
+        "expense_ratio":  0.64,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "SBI Magnum Midcap Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Mid Cap",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.089670156033971743,
+                             "ticker":  "RELIANCE",
+                             "sector":  "Energy",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.087102508394232683,
+                             "ticker":  "LT",
+                             "sector":  "Industrials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.079004542761208774,
+                             "ticker":  "BHARTIARTL",
+                             "sector":  "Telecommunications",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.076436895121469492,
+                             "ticker":  "ITC",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0738692474817302,
+                             "ticker":  "HINDUNILVR",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.071301599841990929,
+                             "ticker":  "MARUTI",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.063203634208967019,
+                             "ticker":  "SUNPHARMA",
+                             "sector":  "Healthcare",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.060635986569227737,
+                             "ticker":  "TATAMOTORS",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.058068338929488449,
+                             "ticker":  "NTPC",
+                             "sector":  "Utilities",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.055500691289749167,
+                             "ticker":  "ASIANPAINT",
+                             "sector":  "Materials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.047402725656725264,
+                             "ticker":  "HDFCBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.044835078016985982,
+                             "ticker":  "ICICIBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.042267430377246694,
+                             "ticker":  "SBIN",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.039699782737507412,
+                             "ticker":  "AXISBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.031601817104483509,
+                             "ticker":  "KOTAKBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.029034169464744224,
+                             "ticker":  "BAJFINANCE",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.026466521825004939,
+                             "ticker":  "INFY",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.023898874185265654,
+                             "ticker":  "TCS",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  96,
+        "expense_ratio":  0.73,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "Quant Mid Cap Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Mid Cap",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.091305208952267777,
+                             "ticker":  "ITC",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.083184789067142009,
+                             "ticker":  "HINDUNILVR",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.080610021786492389,
+                             "ticker":  "MARUTI",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.078035254505842741,
+                             "ticker":  "SUNPHARMA",
+                             "sector":  "Healthcare",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0754604872251931,
+                             "ticker":  "TATAMOTORS",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.067340067340067339,
+                             "ticker":  "NTPC",
+                             "sector":  "Utilities",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.064765300059417719,
+                             "ticker":  "ASIANPAINT",
+                             "sector":  "Materials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.062190532778768071,
+                             "ticker":  "HDFCBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.059615765498118443,
+                             "ticker":  "ICICIBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.051495345612992675,
+                             "ticker":  "SBIN",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.048920578332343041,
+                             "ticker":  "AXISBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.046345811051693407,
+                             "ticker":  "KOTAKBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.043771043771043773,
+                             "ticker":  "BAJFINANCE",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.035650623885918005,
+                             "ticker":  "INFY",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.033075856605268371,
+                             "ticker":  "TCS",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.030501089324618737,
+                             "ticker":  "HCLTECH",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.027926322043969103,
+                             "ticker":  "WIPRO",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.019805902158843335,
+                             "ticker":  "RELIANCE",
+                             "sector":  "Energy",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  97,
+        "expense_ratio":  0.82,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "Kotak Emerging Equity Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Mid Cap",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.087388282025819275,
+                             "ticker":  "SUNPHARMA",
+                             "sector":  "Healthcare",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.084806355511420073,
+                             "ticker":  "TATAMOTORS",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.082224428997020857,
+                             "ticker":  "NTPC",
+                             "sector":  "Utilities",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.079642502482621655,
+                             "ticker":  "ASIANPAINT",
+                             "sector":  "Materials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.071499503475670315,
+                             "ticker":  "HDFCBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.068917576961271113,
+                             "ticker":  "ICICIBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0663356504468719,
+                             "ticker":  "SBIN",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0637537239324727,
+                             "ticker":  "AXISBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.055610724925521354,
+                             "ticker":  "KOTAKBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.053028798411122152,
+                             "ticker":  "BAJFINANCE",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.050446871896722943,
+                             "ticker":  "INFY",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.047864945382323741,
+                             "ticker":  "TCS",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0397219463753724,
+                             "ticker":  "HCLTECH",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.037140019860973192,
+                             "ticker":  "WIPRO",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.034558093346573983,
+                             "ticker":  "RELIANCE",
+                             "sector":  "Energy",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.031976166832174781,
+                             "ticker":  "LT",
+                             "sector":  "Industrials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.023833167825223437,
+                             "ticker":  "BHARTIARTL",
+                             "sector":  "Telecommunications",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.021251241310824232,
+                             "ticker":  "ITC",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  96,
+        "expense_ratio":  0.91,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "Motilal Oswal Midcap Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Mid Cap",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.088532382650029509,
+                             "ticker":  "ASIANPAINT",
+                             "sector":  "Materials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.085957615369380083,
+                             "ticker":  "HDFCBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.083382848088730463,
+                             "ticker":  "ICICIBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.075262428203604681,
+                             "ticker":  "SBIN",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.072687660922955061,
+                             "ticker":  "AXISBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.070112893642305413,
+                             "ticker":  "KOTAKBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.067538126361655793,
+                             "ticker":  "BAJFINANCE",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.059417706476530018,
+                             "ticker":  "INFY",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.056842939195880376,
+                             "ticker":  "TCS",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.054268171915230742,
+                             "ticker":  "HCLTECH",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.051693404634581115,
+                             "ticker":  "WIPRO",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.043572984749455347,
+                             "ticker":  "RELIANCE",
+                             "sector":  "Energy",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.040998217468805706,
+                             "ticker":  "LT",
+                             "sector":  "Industrials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.038423450188156072,
+                             "ticker":  "BHARTIARTL",
+                             "sector":  "Telecommunications",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.035848682907506445,
+                             "ticker":  "ITC",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.027728263022380673,
+                             "ticker":  "HINDUNILVR",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.025153495741731039,
+                             "ticker":  "MARUTI",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.022578728461081405,
+                             "ticker":  "SUNPHARMA",
+                             "sector":  "Healthcare",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  96,
+        "expense_ratio":  1,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "Nippon India Small Cap Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Small Cap",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.089670156033971743,
+                             "ticker":  "SBIN",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.087102508394232683,
+                             "ticker":  "AXISBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.079004542761208774,
+                             "ticker":  "KOTAKBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.076436895121469492,
+                             "ticker":  "BAJFINANCE",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0738692474817302,
+                             "ticker":  "INFY",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.071301599841990929,
+                             "ticker":  "TCS",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.063203634208967019,
+                             "ticker":  "HCLTECH",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.060635986569227737,
+                             "ticker":  "WIPRO",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.058068338929488449,
+                             "ticker":  "RELIANCE",
+                             "sector":  "Energy",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.055500691289749167,
+                             "ticker":  "LT",
+                             "sector":  "Industrials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.047402725656725264,
+                             "ticker":  "BHARTIARTL",
+                             "sector":  "Telecommunications",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.044835078016985982,
+                             "ticker":  "ITC",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.042267430377246694,
+                             "ticker":  "HINDUNILVR",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.039699782737507412,
+                             "ticker":  "MARUTI",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.031601817104483509,
+                             "ticker":  "SUNPHARMA",
+                             "sector":  "Healthcare",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.029034169464744224,
+                             "ticker":  "TATAMOTORS",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.026466521825004939,
+                             "ticker":  "NTPC",
+                             "sector":  "Utilities",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.023898874185265654,
+                             "ticker":  "ASIANPAINT",
+                             "sector":  "Materials",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  95,
+        "expense_ratio":  1.09,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "SBI Small Cap Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Small Cap",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.091305208952267777,
+                             "ticker":  "BAJFINANCE",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.083184789067142009,
+                             "ticker":  "INFY",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.080610021786492389,
+                             "ticker":  "TCS",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.078035254505842741,
+                             "ticker":  "HCLTECH",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0754604872251931,
+                             "ticker":  "WIPRO",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.067340067340067339,
+                             "ticker":  "RELIANCE",
+                             "sector":  "Energy",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.064765300059417719,
+                             "ticker":  "LT",
+                             "sector":  "Industrials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.062190532778768071,
+                             "ticker":  "BHARTIARTL",
+                             "sector":  "Telecommunications",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.059615765498118443,
+                             "ticker":  "ITC",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.051495345612992675,
+                             "ticker":  "HINDUNILVR",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.048920578332343041,
+                             "ticker":  "MARUTI",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.046345811051693407,
+                             "ticker":  "SUNPHARMA",
+                             "sector":  "Healthcare",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.043771043771043773,
+                             "ticker":  "TATAMOTORS",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.035650623885918005,
+                             "ticker":  "NTPC",
+                             "sector":  "Utilities",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.033075856605268371,
+                             "ticker":  "ASIANPAINT",
+                             "sector":  "Materials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.030501089324618737,
+                             "ticker":  "HDFCBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.027926322043969103,
+                             "ticker":  "ICICIBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.019805902158843335,
+                             "ticker":  "SBIN",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  95,
+        "expense_ratio":  1.18,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "Quant Small Cap Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Small Cap",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.087388282025819275,
+                             "ticker":  "HCLTECH",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.084806355511420073,
+                             "ticker":  "WIPRO",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.082224428997020857,
+                             "ticker":  "RELIANCE",
+                             "sector":  "Energy",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.079642502482621655,
+                             "ticker":  "LT",
+                             "sector":  "Industrials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.071499503475670315,
+                             "ticker":  "BHARTIARTL",
+                             "sector":  "Telecommunications",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.068917576961271113,
+                             "ticker":  "ITC",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0663356504468719,
+                             "ticker":  "HINDUNILVR",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0637537239324727,
+                             "ticker":  "MARUTI",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.055610724925521354,
+                             "ticker":  "SUNPHARMA",
+                             "sector":  "Healthcare",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.053028798411122152,
+                             "ticker":  "TATAMOTORS",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.050446871896722943,
+                             "ticker":  "NTPC",
+                             "sector":  "Utilities",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.047864945382323741,
+                             "ticker":  "ASIANPAINT",
+                             "sector":  "Materials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0397219463753724,
+                             "ticker":  "HDFCBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.037140019860973192,
+                             "ticker":  "ICICIBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.034558093346573983,
+                             "ticker":  "SBIN",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.031976166832174781,
+                             "ticker":  "AXISBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.023833167825223437,
+                             "ticker":  "KOTAKBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.021251241310824232,
+                             "ticker":  "BAJFINANCE",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  96,
+        "expense_ratio":  0.55,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "HDFC Small Cap Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Small Cap",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.088532382650029509,
+                             "ticker":  "LT",
+                             "sector":  "Industrials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.085957615369380083,
+                             "ticker":  "BHARTIARTL",
+                             "sector":  "Telecommunications",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.083382848088730463,
+                             "ticker":  "ITC",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.075262428203604681,
+                             "ticker":  "HINDUNILVR",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.072687660922955061,
+                             "ticker":  "MARUTI",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.070112893642305413,
+                             "ticker":  "SUNPHARMA",
+                             "sector":  "Healthcare",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.067538126361655793,
+                             "ticker":  "TATAMOTORS",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.059417706476530018,
+                             "ticker":  "NTPC",
+                             "sector":  "Utilities",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.056842939195880376,
+                             "ticker":  "ASIANPAINT",
+                             "sector":  "Materials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.054268171915230742,
+                             "ticker":  "HDFCBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.051693404634581115,
+                             "ticker":  "ICICIBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.043572984749455347,
+                             "ticker":  "SBIN",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.040998217468805706,
+                             "ticker":  "AXISBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.038423450188156072,
+                             "ticker":  "KOTAKBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.035848682907506445,
+                             "ticker":  "BAJFINANCE",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.027728263022380673,
+                             "ticker":  "INFY",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.025153495741731039,
+                             "ticker":  "TCS",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.022578728461081405,
+                             "ticker":  "HCLTECH",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  95,
+        "expense_ratio":  0.64,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "Mirae Asset ELSS Tax Saver Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "ELSS",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.089670156033971743,
+                             "ticker":  "HINDUNILVR",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.087102508394232683,
+                             "ticker":  "MARUTI",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.079004542761208774,
+                             "ticker":  "SUNPHARMA",
+                             "sector":  "Healthcare",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.076436895121469492,
+                             "ticker":  "TATAMOTORS",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0738692474817302,
+                             "ticker":  "NTPC",
+                             "sector":  "Utilities",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.071301599841990929,
+                             "ticker":  "ASIANPAINT",
+                             "sector":  "Materials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.063203634208967019,
+                             "ticker":  "HDFCBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.060635986569227737,
+                             "ticker":  "ICICIBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.058068338929488449,
+                             "ticker":  "SBIN",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.055500691289749167,
+                             "ticker":  "AXISBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.047402725656725264,
+                             "ticker":  "KOTAKBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.044835078016985982,
+                             "ticker":  "BAJFINANCE",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.042267430377246694,
+                             "ticker":  "INFY",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.039699782737507412,
+                             "ticker":  "TCS",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.031601817104483509,
+                             "ticker":  "HCLTECH",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.029034169464744224,
+                             "ticker":  "WIPRO",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.026466521825004939,
+                             "ticker":  "RELIANCE",
+                             "sector":  "Energy",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.023898874185265654,
+                             "ticker":  "LT",
+                             "sector":  "Industrials",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  97,
+        "expense_ratio":  0.73,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "Axis ELSS Tax Saver Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "ELSS",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.091305208952267777,
+                             "ticker":  "TATAMOTORS",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.083184789067142009,
+                             "ticker":  "NTPC",
+                             "sector":  "Utilities",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.080610021786492389,
+                             "ticker":  "ASIANPAINT",
+                             "sector":  "Materials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.078035254505842741,
+                             "ticker":  "HDFCBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0754604872251931,
+                             "ticker":  "ICICIBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.067340067340067339,
+                             "ticker":  "SBIN",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.064765300059417719,
+                             "ticker":  "AXISBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.062190532778768071,
+                             "ticker":  "KOTAKBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.059615765498118443,
+                             "ticker":  "BAJFINANCE",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.051495345612992675,
+                             "ticker":  "INFY",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.048920578332343041,
+                             "ticker":  "TCS",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.046345811051693407,
+                             "ticker":  "HCLTECH",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.043771043771043773,
+                             "ticker":  "WIPRO",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.035650623885918005,
+                             "ticker":  "RELIANCE",
+                             "sector":  "Energy",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.033075856605268371,
+                             "ticker":  "LT",
+                             "sector":  "Industrials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.030501089324618737,
+                             "ticker":  "BHARTIARTL",
+                             "sector":  "Telecommunications",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.027926322043969103,
+                             "ticker":  "ITC",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.019805902158843335,
+                             "ticker":  "HINDUNILVR",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  97,
+        "expense_ratio":  0.82,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "Parag Parikh ELSS Tax Saver Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "ELSS",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.087388282025819275,
+                             "ticker":  "HDFCBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.084806355511420073,
+                             "ticker":  "ICICIBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.082224428997020857,
+                             "ticker":  "SBIN",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.079642502482621655,
+                             "ticker":  "AXISBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.071499503475670315,
+                             "ticker":  "KOTAKBANK",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.068917576961271113,
+                             "ticker":  "BAJFINANCE",
+                             "sector":  "Financials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0663356504468719,
+                             "ticker":  "INFY",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0637537239324727,
+                             "ticker":  "TCS",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.055610724925521354,
+                             "ticker":  "HCLTECH",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.053028798411122152,
+                             "ticker":  "WIPRO",
+                             "sector":  "Information Technology",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.050446871896722943,
+                             "ticker":  "RELIANCE",
+                             "sector":  "Energy",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.047864945382323741,
+                             "ticker":  "LT",
+                             "sector":  "Industrials",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.0397219463753724,
+                             "ticker":  "BHARTIARTL",
+                             "sector":  "Telecommunications",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.037140019860973192,
+                             "ticker":  "ITC",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.034558093346573983,
+                             "ticker":  "HINDUNILVR",
+                             "sector":  "Consumer Staples",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.031976166832174781,
+                             "ticker":  "MARUTI",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.023833167825223437,
+                             "ticker":  "SUNPHARMA",
+                             "sector":  "Healthcare",
+                             "asset_class":  "equity"
+                         },
+                         {
+                             "weight":  0.021251241310824232,
+                             "ticker":  "TATAMOTORS",
+                             "sector":  "Consumer Discretionary",
+                             "asset_class":  "equity"
+                         }
+                     ],
+        "equity_pct":  95,
+        "expense_ratio":  0.91,
+        "asset_class":  "equity",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "HDFC Corporate Bond Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Corporate Bond",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.088532382650029509,
+                             "ticker":  "GSEC-ILLUSTRATIVE-02",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.085957615369380083,
+                             "ticker":  "T-BILL-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.083382848088730463,
+                             "ticker":  "T-BILL-ILLUSTRATIVE-02",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.075262428203604681,
+                             "ticker":  "SDL-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.072687660922955061,
+                             "ticker":  "SDL-ILLUSTRATIVE-02",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.070112893642305413,
+                             "ticker":  "PSU-BOND-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.067538126361655793,
+                             "ticker":  "PSU-BOND-ILLUSTRATIVE-02",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.059417706476530018,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.056842939195880376,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-02",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.054268171915230742,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-03",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.051693404634581115,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-04",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.043572984749455347,
+                             "ticker":  "CP-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.040998217468805706,
+                             "ticker":  "CD-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.038423450188156072,
+                             "ticker":  "REPO-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.035848682907506445,
+                             "ticker":  "CASH-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.027728263022380673,
+                             "ticker":  "GSEC-ILLUSTRATIVE-03",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.025153495741731039,
+                             "ticker":  "T-BILL-ILLUSTRATIVE-03",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.022578728461081405,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-05",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         }
+                     ],
+        "equity_pct":  0,
+        "expense_ratio":  1,
+        "asset_class":  "debt",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "ICICI Prudential Corporate Bond Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Corporate Bond",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.089670156033971743,
+                             "ticker":  "T-BILL-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.087102508394232683,
+                             "ticker":  "T-BILL-ILLUSTRATIVE-02",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.079004542761208774,
+                             "ticker":  "SDL-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.076436895121469492,
+                             "ticker":  "SDL-ILLUSTRATIVE-02",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.0738692474817302,
+                             "ticker":  "PSU-BOND-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.071301599841990929,
+                             "ticker":  "PSU-BOND-ILLUSTRATIVE-02",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.063203634208967019,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.060635986569227737,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-02",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.058068338929488449,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-03",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.055500691289749167,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-04",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.047402725656725264,
+                             "ticker":  "CP-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.044835078016985982,
+                             "ticker":  "CD-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.042267430377246694,
+                             "ticker":  "REPO-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.039699782737507412,
+                             "ticker":  "CASH-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.031601817104483509,
+                             "ticker":  "GSEC-ILLUSTRATIVE-03",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.029034169464744224,
+                             "ticker":  "T-BILL-ILLUSTRATIVE-03",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.026466521825004939,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-05",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.023898874185265654,
+                             "ticker":  "SDL-ILLUSTRATIVE-03",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         }
+                     ],
+        "equity_pct":  0,
+        "expense_ratio":  1.09,
+        "asset_class":  "debt",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "SBI Liquid Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Liquid",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.091305208952267777,
+                             "ticker":  "T-BILL-ILLUSTRATIVE-02",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.083184789067142009,
+                             "ticker":  "SDL-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.080610021786492389,
+                             "ticker":  "SDL-ILLUSTRATIVE-02",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.078035254505842741,
+                             "ticker":  "PSU-BOND-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.0754604872251931,
+                             "ticker":  "PSU-BOND-ILLUSTRATIVE-02",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.067340067340067339,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.064765300059417719,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-02",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.062190532778768071,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-03",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.059615765498118443,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-04",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.051495345612992675,
+                             "ticker":  "CP-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.048920578332343041,
+                             "ticker":  "CD-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.046345811051693407,
+                             "ticker":  "REPO-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.043771043771043773,
+                             "ticker":  "CASH-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.035650623885918005,
+                             "ticker":  "GSEC-ILLUSTRATIVE-03",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.033075856605268371,
+                             "ticker":  "T-BILL-ILLUSTRATIVE-03",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.030501089324618737,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-05",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.027926322043969103,
+                             "ticker":  "SDL-ILLUSTRATIVE-03",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.019805902158843335,
+                             "ticker":  "GSEC-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         }
+                     ],
+        "equity_pct":  0,
+        "expense_ratio":  1.18,
+        "asset_class":  "debt",
+        "exit_load_pct":  1
+    },
+    {
+        "scheme_name":  "Nippon India Liquid Fund",
+        "exit_load_days":  365,
+        "illustrative":  true,
+        "category":  "Liquid",
+        "amfi_code":  null,
+        "holdings":  [
+                         {
+                             "weight":  0.087388282025819275,
+                             "ticker":  "SDL-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.084806355511420073,
+                             "ticker":  "SDL-ILLUSTRATIVE-02",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.082224428997020857,
+                             "ticker":  "PSU-BOND-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.079642502482621655,
+                             "ticker":  "PSU-BOND-ILLUSTRATIVE-02",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.071499503475670315,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.068917576961271113,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-02",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.0663356504468719,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-03",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.0637537239324727,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-04",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.055610724925521354,
+                             "ticker":  "CP-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.053028798411122152,
+                             "ticker":  "CD-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.050446871896722943,
+                             "ticker":  "REPO-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.047864945382323741,
+                             "ticker":  "CASH-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.0397219463753724,
+                             "ticker":  "GSEC-ILLUSTRATIVE-03",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.037140019860973192,
+                             "ticker":  "T-BILL-ILLUSTRATIVE-03",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.034558093346573983,
+                             "ticker":  "AAA-BOND-ILLUSTRATIVE-05",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.031976166832174781,
+                             "ticker":  "SDL-ILLUSTRATIVE-03",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.023833167825223437,
+                             "ticker":  "GSEC-ILLUSTRATIVE-01",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         },
+                         {
+                             "weight":  0.021251241310824232,
+                             "ticker":  "GSEC-ILLUSTRATIVE-02",
+                             "sector":  "Debt",
+                             "asset_class":  "debt"
+                         }
+                     ],
+        "equity_pct":  0,
+        "expense_ratio":  0.55,
+        "asset_class":  "debt",
+        "exit_load_pct":  1
+    }
+]

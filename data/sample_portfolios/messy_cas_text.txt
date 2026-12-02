@@ -1,0 +1,5 @@
+CAS import extract — values are sample data, not client data.
+As of 2026-12-02
+Folio 001 | Scheme: Mirae Asset Large Cap Fund | Current Value: ₹ 2,25,000 | Purchase Date: 2024-10-12 | Cost: ₹ 1,95,000 | Monthly SIP: ₹ 5,000
+Folio 002 | Scheme: HDFC Mid-Cap Opportunities Fund | Current Value: ₹ 1,75,000 | Purchase Date: 2026-08-01 | Cost: ₹ 1,60,000 | Monthly SIP: ₹ 7,500
+Folio 003 | Scheme: HDFC Corporate Bond Fund | Current Value: ₹ 1,00,000 | Purchase Date: 2023-02-01 | Cost: ₹ 98,000 | Monthly SIP: ₹ 2,000
