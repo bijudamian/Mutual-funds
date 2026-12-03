@@ -7,7 +7,10 @@ from src.agent import run_audit
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def test_all_four_sample_workflows_and_offline_advisor():
+def test_all_four_sample_workflows_and_offline_advisor(monkeypatch):
+    for name in ("LLM_API_KEY", "LLM_BASE_URL", "LLM_MODEL", "OPENCODE_API_KEY", "NUMES_API_KEY", "GEMINI_API_KEY", "GROQ_API_KEY", "OPENAI_API_KEY"):
+        monkeypatch.delenv(name, raising=False)
+    monkeypatch.setattr("src.llm._load_dotenv", lambda: None)
     folder = ROOT / "data/sample_portfolios"
     cases = [
         ("overlapping_retail_cas.csv", False),
