@@ -44,7 +44,7 @@ Build order from blueprint section 7; deliverables from section 8. Last updated 
 
 ## Deploy and live check
 - [x] GitHub repo under `bijudamian`, code pushed (`https://github.com/bijudamian/Mutual-funds`)
-- [ ] Hugging Face Space built and health-checked
+- [x] Hugging Face Space built and health-checked (`https://huggingface.co/spaces/KiriTodoroki/mf-portfolio-rebalancer`)
 - [ ] Streamlit Community Cloud app created and health-checked
 - [x] Vercel preview page deployed and health-checked (`https://mutualfunds-biju-damians-projects.vercel.app`)
 - [ ] Live link clicked through: sample run, charts, report download, safe-failure run
