@@ -9,6 +9,13 @@ import gradio as gr
 import pandas as pd
 import plotly.express as px
 
+try:
+    import spaces
+
+    _GPU = spaces.GPU
+except ImportError:
+    _GPU = lambda fn: fn
+
 from src.agent import run_audit
 from src.llm import provider_mode
 from src.parsing import PortfolioParseError
@@ -30,6 +37,7 @@ def _empty_fig(message: str):
     return fig
 
 
+@_GPU
 def run_gradio_audit(
     uploaded_file,
     sample_label: str,
