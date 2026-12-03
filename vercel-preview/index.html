@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review the deterministic mutual-fund overlap and tax-aware rebalancing prototype.">
+  <title>MF Portfolio Lab · Review build</title>
+  <style>
+    /* Hallmark · v2.0.0 · custom · existing Streamlit palette · Index-First · utilitarian · assignment reviewers · signature: verified audit ledger */
+    /* Hallmark · critique: quiet financial workbench, real sample facts, no decorative dashboard chrome */
+    :root {
+      --navy: #101b33;
+      --ink: #1b2940;
+      --paper: #f5f2eb;
+      --surface: #fffdf8;
+      --mint: #7bc8a4;
+      --mint-dark: #145c46;
+      --gold: #d5a64a;
+      --line: #d8d3c8;
+      --muted: #566173;
+      --font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-display: Georgia, "Times New Roman", serif;
+      --space-1: 0.5rem;
+      --space-2: 1rem;
+      --space-3: 1.5rem;
+      --space-4: 2.5rem;
+      --space-5: 4rem;
+      --radius: 0.75rem;
+      --measure: 72rem;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { overflow-x: clip; scroll-behavior: smooth; }
+    body { overflow-x: clip; margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: 1rem; line-height: 1.6; }
+    a { color: var(--mint-dark); text-underline-offset: 0.2em; }
+    a:focus-visible { outline: 3px solid var(--mint-dark); outline-offset: 4px; border-radius: 2px; }
+    .shell { width: min(calc(100% - 2.5rem), var(--measure)); margin-inline: auto; }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); padding-block: var(--space-3); }
+    .wordmark { color: var(--navy); font-weight: 750; text-decoration: none; letter-spacing: -0.02em; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: var(--space-2); font-size: 0.9375rem; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: var(--space-5); align-items: center; min-height: 34rem; padding-block: var(--space-4) var(--space-5); }
+    h1, h2, h3, p { margin-block-start: 0; }
+    h1, h2 { font-family: var(--font-display); color: var(--navy); text-wrap: balance; }
+    h1 { max-width: 12ch; margin-block-end: var(--space-2); font-size: clamp(2.75rem, 6vw, 5rem); font-weight: 500; line-height: 0.98; letter-spacing: -0.045em; overflow-wrap: break-word; }
+    h2 { margin-block-end: var(--space-2); font-size: clamp(1.8rem, 3vw, 2.5rem); font-weight: 500; line-height: 1.1; }
+    .lede { max-width: 34rem; margin-block-end: var(--space-3); color: var(--muted); font-size: 1.125rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+    .button { display: inline-flex; min-height: 2.75rem; align-items: center; justify-content: center; padding: 0.65rem 1.1rem; border: 1px solid var(--navy); border-radius: 999px; font-weight: 700; text-decoration: none; }
+    .button-primary { background: var(--navy); color: var(--surface); }
+    .button-primary:hover { background: var(--mint-dark); border-color: var(--mint-dark); }
+    .button-secondary { background: transparent; color: var(--navy); }
+    .button-secondary:hover { background: var(--surface); }
+    .ledger { padding: var(--space-3); border-block: 1px solid var(--line); background: var(--surface); box-shadow: 0 1rem 2.5rem color-mix(in srgb, var(--navy) 8%, transparent); }
+    .ledger-head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-2); margin-block-end: var(--space-3); }
+    .ledger-head h2 { margin: 0; font-family: var(--font-body); font-size: 1rem; font-weight: 750; letter-spacing: 0; }
+    .ledger-head a { font-size: 0.875rem; }
+    .metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-2); margin: 0 0 var(--space-3); }
+    .metric { min-width: 0; }
+    .metric dt { color: var(--muted); font-size: 0.8125rem; }
+    .metric dd { margin: 0; color: var(--navy); font-size: clamp(1.25rem, 2.5vw, 1.8rem); font-weight: 750; line-height: 1.2; }
+    .holding { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-2); padding-block: 0.65rem; border-block-start: 1px solid var(--line); font-size: 0.9375rem; }
+    .holding span:last-child { color: var(--navy); font-variant-numeric: tabular-nums; font-weight: 700; }
+    .note { margin: var(--space-2) 0 0; padding-inline-start: var(--space-2); border-inline-start: 3px solid var(--gold); color: var(--muted); font-size: 0.875rem; }
+    .section { padding-block: var(--space-5); border-block-start: 1px solid var(--line); }
+    .section-grid { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: var(--space-5); }
+    .checks { margin: 0; padding: 0; list-style: none; }
+    .checks li { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: var(--space-2); padding-block: var(--space-2); border-block-start: 1px solid var(--line); }
+    .checks strong { color: var(--navy); }
+    .sample-table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+    .sample-table caption { margin-block-end: var(--space-2); color: var(--muted); text-align: start; }
+    .sample-table th, .sample-table td { padding: 0.75rem; border-block-end: 1px solid var(--line); text-align: start; vertical-align: top; }
+    .sample-table th { color: var(--navy); font-weight: 700; }
+    .sample-table td:last-child, .sample-table th:last-child { text-align: end; }
+    .footer { display: flex; justify-content: space-between; gap: var(--space-3); padding-block: var(--space-3) var(--space-4); border-block-start: 1px solid var(--line); color: var(--muted); font-size: 0.875rem; }
+    @media (max-width: 48rem) {
+      .hero, .section-grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-3); }
+      .hero { min-height: auto; padding-block-start: var(--space-3); }
+      .metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .checks li { grid-template-columns: minmax(0, 1fr); gap: 0; }
+      .footer { flex-direction: column; gap: var(--space-1); }
+      .table-scroll { overflow-x: auto; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="shell nav">
+    <a class="wordmark" href="./">MF Portfolio Lab</a>
+    <nav class="nav-links" aria-label="Project links">
+      <a href="./sample-audit.html">Sample audit</a>
+      <a href="https://github.com/bijudamian/Mutual-funds">Source</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="shell hero">
+      <div>
+        <h1>Portfolio overlap, made inspectable.</h1>
+        <p class="lede">Deterministic mutual-fund analysis with safe failure and reviewable samples.</p>
+        <div class="actions">
+          <a class="button button-primary" href="https://bijudamian-mf-portfolio-rebalancer.hf.space">Open live audit</a>
+          <a class="button button-secondary" href="https://github.com/bijudamian/Mutual-funds">Read the code</a>
+        </div>
+      </div>
+
+      <article class="ledger" aria-labelledby="sample-heading">
+        <div class="ledger-head">
+          <h2 id="sample-heading">Overlapping retail CAS</h2>
+          <a href="./sample-audit.html">Full snapshot</a>
+        </div>
+        <dl class="metrics">
+          <div class="metric"><dt>Verified value</dt><dd>₹18.0L</dd></div>
+          <div class="metric"><dt>Monthly SIP</dt><dd>₹34k</dd></div>
+          <div class="metric"><dt>Diversification</dt><dd>73/100</dd></div>
+        </dl>
+        <div class="holding"><span>Infosys · INFY</span><span>7.36%</span></div>
+        <div class="holding"><span>TCS · TCS</span><span>7.10%</span></div>
+        <div class="holding"><span>HCL Technologies · HCLTECH</span><span>6.41%</span></div>
+        <p class="note">Illustrative holdings and the assignment’s post-July-2024 tax assumptions. Not investment or tax advice.</p>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="shell section-grid">
+        <div>
+          <h2>Verified before explained.</h2>
+          <p class="lede">Python computes every weight, tax estimate and target. LangGraph routes the audit. Optional model prose stays downstream of those results.</p>
+        </div>
+        <ul class="checks">
+          <li><strong>Parse</strong><span>CSV, JSON and CAS-like text resolve against 25 illustrative schemes.</span></li>
+          <li><strong>Check</strong><span>The coverage gate stops analysis below 50% verified portfolio value.</span></li>
+          <li><strong>Verify</strong><span>Fund allowlists, target totals and value conservation gate the simulated plan.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <h2>Four review cases.</h2>
+        <div class="table-scroll">
+          <table class="sample-table">
+            <caption>Each case runs through the same local graph as the interactive app.</caption>
+            <thead><tr><th scope="col">Sample</th><th scope="col">Input</th><th scope="col">Expected result</th></tr></thead>
+            <tbody>
+              <tr><td>Overlapping retail CAS</td><td>CSV</td><td>Verified plan</td></tr>
+              <tr><td>Aggressive SIP + recent lots</td><td>JSON</td><td>Verified plan</td></tr>
+              <tr><td>Messy CAS-like text</td><td>TXT</td><td>Verified plan; one tax lot unknown</td></tr>
+              <tr><td>Unknown funds safe failure</td><td>CSV</td><td>Halt at 10% verified coverage</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <span>Illustrative educational prototype. No transactions are executed.</span>
+    <a href="https://github.com/bijudamian/Mutual-funds/blob/main/README.md">Method and limitations</a>
+  </footer>
+</body>
+</html>
