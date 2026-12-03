@@ -1,6 +1,7 @@
 """Provider selection tests: no network, no real keys."""
 import os
 import tempfile
+from types import SimpleNamespace
 from pathlib import Path
 
 from src import llm
@@ -48,3 +49,55 @@ def test_dotenv_ignores_unknown_names(monkeypatch):
         llm._load_dotenv()
         assert llm.provider_mode()[0] == "gemini"
         assert "TOTALLY_UNRELATED" not in os.environ
+
+
+def test_provider_failure_falls_through_in_order_and_reports_success(monkeypatch):
+    for name in ("LLM_API_KEY", "LLM_BASE_URL", "LLM_MODEL", "OPENCODE_API_KEY", "NUMES_API_KEY", "GEMINI_API_KEY", "GROQ_API_KEY", "OPENAI_API_KEY"):
+        monkeypatch.delenv(name, raising=False)
+    monkeypatch.setattr(llm, "_load_dotenv", lambda: None)
+    monkeypatch.setenv("OPENCODE_API_KEY", "pickle")
+    monkeypatch.setenv("NUMES_API_KEY", "numes")
+    monkeypatch.setenv("GEMINI_API_KEY", "gemini")
+    calls = []
+
+    class FakeClient:
+        def __init__(self, *, api_key, base_url, **kwargs):
+            self.api_key = api_key
+            self.chat = SimpleNamespace(completions=SimpleNamespace(create=self.create))
+
+        def create(self, **kwargs):
+            calls.append(self.api_key)
+            if self.api_key != "gemini":
+                raise RuntimeError("provider unavailable")
+            return SimpleNamespace(choices=[SimpleNamespace(message=SimpleNamespace(content='{"summary":"ok","explanation":"grounded","next_steps":[]}'))])
+
+    monkeypatch.setattr("openai.OpenAI", FakeClient)
+    response = llm.explain_with_provider(None, None, None)
+    assert calls == ["pickle", "numes", "gemini"]
+    assert response.mode == "gemini"
+    assert response.summary == "ok"
+
+
+def test_all_provider_failures_use_offline_and_name_attempts(monkeypatch):
+    for name in ("LLM_API_KEY", "LLM_BASE_URL", "LLM_MODEL", "OPENCODE_API_KEY", "NUMES_API_KEY", "GEMINI_API_KEY", "GROQ_API_KEY", "OPENAI_API_KEY"):
+        monkeypatch.delenv(name, raising=False)
+    monkeypatch.setattr(llm, "_load_dotenv", lambda: None)
+    monkeypatch.setenv("OPENCODE_API_KEY", "pickle")
+    monkeypatch.setenv("NUMES_API_KEY", "numes")
+    calls = []
+
+    class FakeClient:
+        def __init__(self, *, api_key, **kwargs):
+            self.api_key = api_key
+            self.chat = SimpleNamespace(completions=SimpleNamespace(create=self.create))
+
+        def create(self, **kwargs):
+            calls.append(self.api_key)
+            raise RuntimeError("offline")
+
+    monkeypatch.setattr("openai.OpenAI", FakeClient)
+    response = llm.explain_with_provider(None, None, None)
+    assert calls == ["pickle", "numes"]
+    assert response.mode == "offline"
+    assert "bigpickle (RuntimeError)" in response.explanation
+    assert "numes (RuntimeError)" in response.explanation

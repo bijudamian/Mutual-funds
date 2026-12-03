@@ -93,14 +93,11 @@ def explain_with_provider(
     halted: bool = False,
     reason: str | None = None,
 ) -> AdvisorResponse:
-    mode, api_key, base_url = provider_mode(api_key_override)
+    first_mode, first_key, first_url = provider_mode(api_key_override)
     fallback = offline_advisor(overlap, tax, plan, halted=halted, reason=reason)
-    if mode == "offline":
+    if first_mode == "offline":
         return fallback
-    try:
-        from openai import OpenAI
-
-        computed: dict[str, Any] = {
+    computed: dict[str, Any] = {
             "breaches": [item.model_dump(mode="json") for item in overlap.breaches] if overlap else [],
             "top_overlapping_stocks": [item.model_dump(mode="json") for item in overlap.top_overlapping_stocks] if overlap else [],
             "verified_coverage_pct": next((item.actual_pct for item in overlap.breaches if item.kind == "coverage"), 100.0) if overlap else None,
@@ -109,19 +106,39 @@ def explain_with_provider(
             "tax_unknown_lots": tax.unknown_lot_count if tax else None,
             "plan_warnings": plan.warnings if plan else [],
         }
-        # Free-tier endpoints can take longer than 20s for a structured reply.
-        client = OpenAI(api_key=api_key, base_url=base_url, timeout=45.0, max_retries=1)
-        response = client.chat.completions.create(
-            model=provider_model(mode),
-            temperature=0,
-            response_format={"type": "json_object"},
-            messages=[
+    # Explicit overrides are a single deliberate provider choice. Otherwise
+    # walk configured providers in priority order, then use deterministic prose.
+    candidates = [(first_mode, first_key, first_url)]
+    if not api_key_override and first_mode != "custom":
+        candidates = []
+        _load_dotenv()
+        for candidate_mode, key_name, candidate_url, _model in PROVIDERS:
+            candidate_key = os.environ.get(key_name)
+            if candidate_key:
+                candidates.append((candidate_mode, candidate_key, candidate_url or None))
+    errors: list[str] = []
+    try:
+        from openai import OpenAI
+    except Exception as exc:
+        return fallback.model_copy(update={"explanation": fallback.explanation + f" Optional provider client unavailable ({type(exc).__name__}); deterministic offline text was used."})
+    for mode, api_key, base_url in candidates:
+        try:
+            # Free-tier endpoints can take longer than 20s for a structured reply.
+            client = OpenAI(api_key=api_key, base_url=base_url, timeout=45.0, max_retries=0)
+            response = client.chat.completions.create(
+                model=provider_model(mode),
+                temperature=0,
+                response_format={"type": "json_object"},
+                messages=[
                 {"role": "system", "content": "You explain a computed Indian mutual-fund audit. Do not calculate, estimate, repeat or invent any numeric amount, rate, percentage, date, count, score, tax or target. Do not create trades. Use only facts explicitly present in the supplied computed JSON. A null or missing field must be omitted; never infer that other facts or metrics are missing. Return JSON with exactly summary (string), explanation (string), next_steps (array of strings). Keep it concise, state that holdings are illustrative, and remind the reader to validate before acting."},
                 {"role": "user", "content": json.dumps(computed, ensure_ascii=False)},
-            ],
-        )
-        content = response.choices[0].message.content or ""
-        parsed = AdvisorTextResponse.model_validate_json(content)
-        return AdvisorResponse(**parsed.model_dump(), mode=mode)
-    except Exception as exc:
-        return fallback.model_copy(update={"explanation": fallback.explanation + f" Optional {mode} explanation was unavailable ({type(exc).__name__}); deterministic offline text was used."})
+                ],
+            )
+            content = response.choices[0].message.content or ""
+            parsed = AdvisorTextResponse.model_validate_json(content)
+            return AdvisorResponse(**parsed.model_dump(), mode=mode)
+        except Exception as exc:
+            errors.append(f"{mode} ({type(exc).__name__})")
+    attempted = ", ".join(errors)
+    detail = f" Configured prose providers were unavailable: {attempted}; deterministic offline text was used." if attempted else ""
+    return fallback.model_copy(update={"explanation": fallback.explanation + detail})
