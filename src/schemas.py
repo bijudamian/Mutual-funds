@@ -244,7 +244,7 @@ class AdvisorResponse(StrictModel):
     summary: str = Field(min_length=1, max_length=1200)
     explanation: str = Field(min_length=1, max_length=4000)
     next_steps: list[str] = Field(default_factory=list, max_length=8)
-    mode: Literal["gemini", "openai", "offline"]
+    mode: Literal["gemini", "openai", "offline", "bigpickle", "numes", "groq", "custom"]
     grounded_in_computed_data: bool = True
 
 

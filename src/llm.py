@@ -11,9 +11,24 @@ from src.schemas import AdvisorResponse, AdvisorTextResponse, OverlapAnalysis, R
 GEMINI_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai/"
 GEMINI_MODEL = "gemini-2.5-flash"
 
+# Any OpenAI-compatible endpoint works. Order matters: the first key found wins.
+# Big Pickle is the OpenCode Zen default; set OPENCODE_API_KEY (or LLM_* below) to use it.
+PROVIDERS: tuple[tuple[str, str, str, str], ...] = (
+    ("bigpickle", "OPENCODE_API_KEY", "https://opencode.ai/zen/v1", "big-pickle"),
+    ("numes", "NUMES_API_KEY", "https://api.numes.ai/api/v1", "deepseek/deepseek-v4.1-flash:free"),
+    ("gemini", "GEMINI_API_KEY", GEMINI_BASE_URL, GEMINI_MODEL),
+    ("groq", "GROQ_API_KEY", "https://api.groq.com/openai/v1", "llama-3.3-70b-versatile"),
+    ("openai", "OPENAI_API_KEY", "", "gpt-4o-mini"),
+)
+_DOTENV_NAMES = {"LLM_API_KEY", "LLM_BASE_URL", "LLM_MODEL"} | {entry[1] for entry in PROVIDERS}
+
+
+def _dotenv_path() -> Path:
+    return Path(__file__).resolve().parents[1] / ".env"
+
 
 def _load_dotenv() -> None:
-    path = Path(__file__).resolve().parents[1] / ".env"
+    path = _dotenv_path()
     if not path.exists():
         return
     for line in path.read_text(encoding="utf-8-sig").splitlines():
@@ -21,21 +36,33 @@ def _load_dotenv() -> None:
         if not stripped or stripped.startswith("#") or "=" not in stripped:
             continue
         name, value = stripped.split("=", 1)
-        if name.strip() in {"GEMINI_API_KEY", "OPENAI_API_KEY"} and value.strip():
+        if name.strip() in _DOTENV_NAMES and value.strip():
             os.environ.setdefault(name.strip(), value.strip().strip("\"'"))
 
 
 def provider_mode(api_key_override: str | None = None) -> tuple[str, str | None, str | None]:
+    """Return (mode, api_key, base_url). Mode offline means the deterministic advisor."""
     _load_dotenv()
     if api_key_override:
-        return "gemini", api_key_override, GEMINI_BASE_URL
-    gemini = os.environ.get("GEMINI_API_KEY")
-    if gemini:
-        return "gemini", gemini, GEMINI_BASE_URL
-    openai_key = os.environ.get("OPENAI_API_KEY")
-    if openai_key:
-        return "openai", openai_key, None
+        return "custom", api_key_override, os.environ.get("LLM_BASE_URL") or GEMINI_BASE_URL
+    # Explicit generic override beats the named registry.
+    if os.environ.get("LLM_API_KEY") and os.environ.get("LLM_BASE_URL"):
+        return "custom", os.environ["LLM_API_KEY"], os.environ["LLM_BASE_URL"]
+    for mode, key_name, base_url, _model in PROVIDERS:
+        key = os.environ.get(key_name)
+        if key:
+            return mode, key, base_url or None
     return "offline", None, None
+
+
+def provider_model(mode: str) -> str:
+    """Model id for a provider; LLM_MODEL overrides any provider default."""
+    if os.environ.get("LLM_MODEL"):
+        return os.environ["LLM_MODEL"]
+    for name, _key_name, _base_url, model in PROVIDERS:
+        if name == mode:
+            return model
+    return GEMINI_MODEL
 
 
 def offline_advisor(overlap: OverlapAnalysis | None, tax: TaxAnalysis | None, plan: RebalancePlan | None, *, halted: bool = False, reason: str | None = None) -> AdvisorResponse:
@@ -82,9 +109,10 @@ def explain_with_provider(
             "tax_unknown_lots": tax.unknown_lot_count if tax else None,
             "plan_warnings": plan.warnings if plan else [],
         }
-        client = OpenAI(api_key=api_key, base_url=base_url, timeout=20.0, max_retries=0)
+        # Free-tier endpoints can take longer than 20s for a structured reply.
+        client = OpenAI(api_key=api_key, base_url=base_url, timeout=45.0, max_retries=1)
         response = client.chat.completions.create(
-            model=GEMINI_MODEL if mode == "gemini" else os.environ.get("OPENAI_MODEL", "gpt-4o-mini"),
+            model=provider_model(mode),
             temperature=0,
             response_format={"type": "json_object"},
             messages=[

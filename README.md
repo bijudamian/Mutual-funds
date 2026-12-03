@@ -1,3 +1,13 @@
+---
+title: MF Overlap and Rebalance Agent
+emoji: ":bar_chart:"
+colorFrom: green
+colorTo: blue
+sdk: docker
+app_port: 8501
+pinned: false
+---
+
 # Mutual Fund Portfolio Overlap & Tax-Aware Rebalancing Agent
 
 An offline-first Python 3.12 demo for Indian IFAs. It parses CSV, JSON or CAS-like text, resolves scheme names against a bundled catalogue, audits verified holdings overlap, estimates supported lot-level tax and exit load, and simulates target weights. LangGraph coordinates the flow. Optional Gemini/OpenAI-compatible calls can explain computed findings; they never calculate portfolio weights, taxes or rupees.
@@ -17,7 +27,9 @@ python scripts\audit_samples.py
 python -m streamlit run app.py
 ```
 
-Open the local Streamlit URL printed in the terminal. No account, API key, network access or portfolio persistence is required for the sample flows. To use the optional prose adapter, copy `.env.example` to `.env` and set `GEMINI_API_KEY` or `OPENAI_API_KEY`; `.env` is ignored by git. The Gemini-compatible endpoint uses `gemini-2.5-flash`. The UI also accepts a temporary Gemini key override. If no provider is configured or a call fails, the validated deterministic advisor runs and the trace records offline/fallback mode. Keep keys out of source, screenshots and shared folders.
+Open the local Streamlit URL printed in the terminal. No account, API key, network access or portfolio persistence is required for the sample flows. To use the optional prose adapter, copy `.env.example` to `.env` and set one key. The first key found wins: `OPENCODE_API_KEY` (OpenCode Zen, model `big-pickle`), `NUMES_API_KEY`, `GEMINI_API_KEY`, `GROQ_API_KEY`, `OPENAI_API_KEY`. For any other OpenAI-compatible endpoint, set `LLM_API_KEY`, `LLM_BASE_URL` and `LLM_MODEL` together; this is how Big Pickle is enabled when an OpenCode Zen key is available. If no provider is configured or a call fails, the validated deterministic advisor runs and the trace records offline/fallback mode. Keep keys out of source, screenshots and shared folders.
+
+Docker/Hugging Face Space: `docker build -t mf-rebalance . && docker run -p 8501:8501 mf-rebalance`. The Space serves on port 8501 and needs no key for the offline path; set a provider key as a Space secret for prose explanations.
 
 ## Inputs
 
