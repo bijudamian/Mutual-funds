@@ -17,8 +17,8 @@ An offline-first Python 3.12 demo for Indian IFAs. It parses CSV, JSON or CAS-li
 ## Run locally
 
 ```powershell
-cd R:\AI-HUB\Projects\mf-portfolio-rebalancer-agent
-& 'C:\Users\Biju Damian\AppData\Local\Programs\Python\Python312\python.exe' -m venv .venv
+cd mf-portfolio-rebalancer-agent
+& python.exe' -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
