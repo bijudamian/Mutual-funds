@@ -43,9 +43,9 @@ Build order from blueprint section 7; deliverables from section 8. Last updated 
 - [ ] 2.5-minute demo video recorded (user action)
 
 ## Deploy and live check
-- [ ] GitHub repo under `bijudamian`, code pushed (not created or pushed yet)
+- [x] GitHub repo under `bijudamian`, code pushed (`https://github.com/bijudamian/Mutual-funds`)
 - [ ] Hugging Face Space built and health-checked
 - [ ] Streamlit Community Cloud app created and health-checked
-- [ ] Vercel preview page deployed and health-checked
+- [x] Vercel preview page deployed and health-checked (`https://mutualfunds-biju-damians-projects.vercel.app`)
 - [ ] Live link clicked through: sample run, charts, report download, safe-failure run
 - [ ] Incognito check of live link (user or agent browser)
